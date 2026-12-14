@@ -1,0 +1,11 @@
+Mi propuesta es montar un sistema de nube privada y copias de seguridad para una pequeña empresa.
+
+La idea es usar herramientas gratuitas para que los trabajadores puedan acceder a sus archivos de forma segura desde cualquier sitio, y tener un sistema automático que guarde copias de seguridad cada día para no perder datos.
+
+Es un proyecto muy práctico, y me he fijado en esto ya que toca un poco de todo lo que estamos viendo en clase. redes, servidores y seguridad.Y que resuelve un problema real sin meternos en inventos raros.
+
+En cuanto al presupuesto, sería bastante económico porque usaríamos software libre:
+- Un servidor pequeño tipo un minipc o un equipo de segunda mano: unos 350€
+- Discos duros para almacenamiento y copias: unos 150€
+- Un dominio en internet: unos 15€
+Total estimado: unos 515€.
